@@ -5,10 +5,10 @@
     "universeSize": null,
     "filedDate": "2026-12-04",
     "dateRange": {
-      "from": "2026-11-29",
-      "to": "2026-12-09"
+      "from": "2026-11-30",
+      "to": "2026-12-10"
     },
-    "generatedAt": "2026-12-09T16:06:41.087Z",
+    "generatedAt": "2026-12-10T17:53:53.312Z",
     "filingsScanned": 6986,
     "monthlyRowCap": 3000,
     "daysPerMonthCap": 999,
@@ -55979,6 +55979,24 @@
       "clusterCount": 6
     },
     {
+      "ticker": "CX",
+      "company": "CEMEX SAB DE CV",
+      "filer": "Menendez Sergio Mauricio",
+      "role": "President",
+      "txType": "매도",
+      "shares": 397580,
+      "price": 10.06,
+      "value": 3999654,
+      "ownBefore": 3979960,
+      "filedDate": "2026-12-01",
+      "txDate": "2026-11-27",
+      "ownAfter": 3781170,
+      "ownChangePct": -5,
+      "id": "f4-0002018307-26-000006",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1076378/000201830726000006/primary_doc.xml",
+      "clusterCount": 4
+    },
+    {
       "ticker": "SYK",
       "company": "STRYKER CORP",
       "filer": "Menon Viju",
@@ -82851,24 +82869,6 @@
       "id": "f4-0001772409-26-000009",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1089063/000177240926000009/wk-form4_1790281326.xml",
       "clusterCount": 7
-    },
-    {
-      "ticker": "CX",
-      "company": "CEMEX SAB DE CV",
-      "filer": "Menendez Sergio Mauricio",
-      "role": "President",
-      "txType": "매도",
-      "shares": 198790,
-      "price": 10.06,
-      "value": 1999827,
-      "ownBefore": 3979960,
-      "filedDate": "2026-12-01",
-      "txDate": "2026-11-27",
-      "ownAfter": 3781170,
-      "ownChangePct": -5,
-      "id": "f4-0002018307-26-000006",
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1076378/000201830726000006/primary_doc.xml",
-      "clusterCount": 4
     },
     {
       "ticker": "IBEX",
