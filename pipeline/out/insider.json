@@ -5,11 +5,11 @@
     "universeSize": null,
     "filedDate": "2026-12-04",
     "dateRange": {
-      "from": "2026-11-30",
-      "to": "2026-12-10"
+      "from": "2026-12-01",
+      "to": "2026-12-11"
     },
-    "generatedAt": "2026-12-10T17:53:53.312Z",
-    "filingsScanned": 6986,
+    "generatedAt": "2026-12-11T19:16:38.729Z",
+    "filingsScanned": 5869,
     "monthlyRowCap": 3000,
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
@@ -82601,24 +82601,6 @@
       "clusterCount": 1
     },
     {
-      "ticker": "TPST",
-      "company": "Tempest Therapeutics, Inc.",
-      "filer": "Angel Matthew",
-      "role": "CEO",
-      "txType": "매수",
-      "shares": 7366482,
-      "price": 0.27,
-      "value": 2000000,
-      "ownBefore": 231482,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-29",
-      "ownAfter": 3914723,
-      "ownChangePct": 1591.2,
-      "id": "f4-0001213900-26-124971",
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1931356/000121390026124971/ownership.xml",
-      "clusterCount": 1
-    },
-    {
       "ticker": "FBDT",
       "company": "First Breach, Inc.",
       "filer": "Basolis Elbert G Jr",
@@ -82635,6 +82617,24 @@
       "id": "f4-0001213900-26-126592",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1892704/000121390026126592/marketforms-74489.xml",
       "clusterCount": 3
+    },
+    {
+      "ticker": "TPST",
+      "company": "Tempest Therapeutics, Inc.",
+      "filer": "Angel Matthew",
+      "role": "CEO",
+      "txType": "매수",
+      "shares": 7366482,
+      "price": 0.27,
+      "value": 2000000,
+      "ownBefore": 231482,
+      "filedDate": "2026-11-30",
+      "txDate": "2026-11-29",
+      "ownAfter": 3914723,
+      "ownChangePct": 1591.2,
+      "id": "f4-0001213900-26-124971",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1931356/000121390026124971/ownership.xml",
+      "clusterCount": 1
     },
     {
       "ticker": "AMG",
@@ -140039,24 +140039,6 @@
       "clusterCount": 3
     },
     {
-      "ticker": "VANI",
-      "company": "Vivani Medical, Inc.",
-      "filer": "Williams Gregg",
-      "role": "10%대주주",
-      "txType": "매수",
-      "shares": 468508,
-      "price": 1.35,
-      "value": 630336,
-      "ownBefore": 84909076,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-27",
-      "ownAfter": 85293805,
-      "ownChangePct": 0.5,
-      "id": "f4-0001753926-26-002260",
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002260/form4.xml",
-      "clusterCount": 2
-    },
-    {
       "ticker": "DLTR",
       "company": "DOLLAR TREE, INC.",
       "filer": "Aflatooni Robert",
@@ -145527,6 +145509,24 @@
       "id": "f4-0001240801-26-000004",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1240801/000124080126000004/wk-form4_1788899160.xml",
       "clusterCount": 3
+    },
+    {
+      "ticker": "VANI",
+      "company": "Vivani Medical, Inc.",
+      "filer": "Williams Gregg",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 424960,
+      "price": 1.35,
+      "value": 572852,
+      "ownBefore": 85081325,
+      "filedDate": "2026-12-02",
+      "txDate": "2026-11-27",
+      "ownAfter": 85293805,
+      "ownChangePct": 0.2,
+      "id": "f4-0001753926-26-002303",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1266806/000175392626002303/form4.xml",
+      "clusterCount": 2
     },
     {
       "ticker": "QTRX",
@@ -175211,24 +175211,6 @@
       "clusterCount": 3
     },
     {
-      "ticker": "FA",
-      "company": "FIRST ADVANTAGE CORP",
-      "filer": "Nairne Douglas",
-      "role": "COO",
-      "txType": "매도",
-      "shares": 15000,
-      "price": 22,
-      "value": 330000,
-      "ownBefore": 54369,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-27",
-      "ownAfter": 46869,
-      "ownChangePct": -13.8,
-      "id": "f4-0001210677-26-000063",
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1210677/000121067726000063/form4.xml",
-      "clusterCount": 3
-    },
-    {
       "ticker": "COSM",
       "company": "Cosmos Health Inc.",
       "filer": "Siokas Grigorios",
@@ -175245,6 +175227,24 @@
       "id": "f4-0001477932-26-007386",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1474167/000147793226007386/form4.xml",
       "clusterCount": 1
+    },
+    {
+      "ticker": "FA",
+      "company": "FIRST ADVANTAGE CORP",
+      "filer": "Nairne Douglas",
+      "role": "COO",
+      "txType": "매도",
+      "shares": 15000,
+      "price": 22,
+      "value": 330000,
+      "ownBefore": 54369,
+      "filedDate": "2026-11-30",
+      "txDate": "2026-11-27",
+      "ownAfter": 46869,
+      "ownChangePct": -13.8,
+      "id": "f4-0001210677-26-000063",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1210677/000121067726000063/form4.xml",
+      "clusterCount": 3
     },
     {
       "ticker": "DTI",
@@ -200753,24 +200753,6 @@
       "clusterCount": 2
     },
     {
-      "ticker": "NYAX",
-      "company": "Nayax Ltd.",
-      "filer": "Aharon Yaron",
-      "role": "COO",
-      "txType": "매도",
-      "shares": 4000,
-      "price": 50,
-      "value": 200000,
-      "ownBefore": 20794,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-27",
-      "ownAfter": 18794,
-      "ownChangePct": -9.6,
-      "id": "f4-0001976408-26-000987",
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/2081587/000197640826000987/primary_doc.xml",
-      "clusterCount": 5
-    },
-    {
       "ticker": "1314152",
       "company": "JLL Income Property Trust, Inc.",
       "filer": "Zeigler Robin Mcbride",
@@ -200787,6 +200769,24 @@
       "id": "f4-0001314152-26-000249",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1314152/000131415226000249/wk-form4_1796415455.xml",
       "clusterCount": 1
+    },
+    {
+      "ticker": "NYAX",
+      "company": "Nayax Ltd.",
+      "filer": "Aharon Yaron",
+      "role": "COO",
+      "txType": "매도",
+      "shares": 4000,
+      "price": 50,
+      "value": 200000,
+      "ownBefore": 20794,
+      "filedDate": "2026-11-30",
+      "txDate": "2026-11-27",
+      "ownAfter": 18794,
+      "ownChangePct": -9.6,
+      "id": "f4-0001976408-26-000987",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2081587/000197640826000987/primary_doc.xml",
+      "clusterCount": 5
     },
     {
       "ticker": "FUNC",
@@ -274337,24 +274337,6 @@
       "clusterCount": 4
     },
     {
-      "ticker": "OPNW",
-      "company": "OpenWorld, Inc.",
-      "filer": "Stedham Adam H",
-      "role": "President",
-      "txType": "매수",
-      "shares": 49548,
-      "price": 0.5,
-      "value": 24716,
-      "ownBefore": 455142,
-      "filedDate": "2026-11-30",
-      "txDate": "2026-11-30",
-      "ownAfter": 479916,
-      "ownChangePct": 5.4,
-      "id": "f4-0000891839-26-000511",
-      "secUrl": "https://www.sec.gov/Archives/edgar/data/1104038/000089183926000511/form4.xml",
-      "clusterCount": 2
-    },
-    {
       "ticker": "BETR",
       "company": "Better Home &amp; Finance Holding Co",
       "filer": "Tuffin Paula",
@@ -274371,6 +274353,24 @@
       "id": "f4-0001989210-26-000034",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1835856/000198921026000034/wk-form4_1796346957.xml",
       "clusterCount": 4
+    },
+    {
+      "ticker": "OPNW",
+      "company": "OpenWorld, Inc.",
+      "filer": "Stedham Adam H",
+      "role": "President",
+      "txType": "매수",
+      "shares": 49548,
+      "price": 0.5,
+      "value": 24716,
+      "ownBefore": 455142,
+      "filedDate": "2026-11-30",
+      "txDate": "2026-11-30",
+      "ownAfter": 479916,
+      "ownChangePct": 5.4,
+      "id": "f4-0000891839-26-000511",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1104038/000089183926000511/form4.xml",
+      "clusterCount": 2
     },
     {
       "ticker": "ALAB",
