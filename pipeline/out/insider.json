@@ -5,11 +5,11 @@
     "universeSize": null,
     "filedDate": "2026-12-04",
     "dateRange": {
-      "from": "2026-12-01",
-      "to": "2026-12-11"
+      "from": "2026-12-02",
+      "to": "2026-12-12"
     },
-    "generatedAt": "2026-12-11T19:16:38.729Z",
-    "filingsScanned": 5869,
+    "generatedAt": "2026-12-12T17:39:36.347Z",
+    "filingsScanned": 4874,
     "monthlyRowCap": 3000,
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
