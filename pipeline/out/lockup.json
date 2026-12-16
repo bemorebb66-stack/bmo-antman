@@ -1,7 +1,7 @@
 {
   "meta": {
     "source": "SEC EDGAR full-text search + 424B4 prospectus 본문 파싱",
-    "generatedAt": "2026-12-15T22:57:33.251Z",
+    "generatedAt": "2026-12-16T14:50:38.948Z",
     "candidatesChecked": 81,
     "note": "락업일수·공모가만 SEC 원문에서 추출. 발행주식수(유통물량 비율)·현재가·시총 등은 미포함(발행구조가 회사마다 달라 정규식으로 신뢰성 있게 추출 불가 / 실시간 시세는 별도 유료·무료 API 연동 필요)."
   },
@@ -103,6 +103,16 @@
       "ipoDate": "2026-06-05",
       "ipoPrice": 13.5,
       "lockupDate": "2026-09-03",
+      "lockupDays": 90,
+      "underwriter": null
+    },
+    {
+      "id": "lk-0001140361-26-026625",
+      "ticker": "SIND",
+      "company": "Sinda Ltd.",
+      "ipoDate": "2026-06-29",
+      "ipoPrice": 12,
+      "lockupDate": "2026-09-27",
       "lockupDays": 90,
       "underwriter": null
     },
