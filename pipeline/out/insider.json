@@ -3,13 +3,13 @@
     "source": "SEC EDGAR daily form index + Form 4 XML",
     "universe": "All SEC Form 4 issuers",
     "universeSize": null,
-    "filedDate": "2026-12-21",
+    "filedDate": "2026-12-22",
     "dateRange": {
-      "from": "2026-12-12",
-      "to": "2026-12-22"
+      "from": "2026-12-13",
+      "to": "2026-12-23"
     },
-    "generatedAt": "2026-12-22T10:21:32.239Z",
-    "filingsScanned": 9431,
+    "generatedAt": "2026-12-23T09:49:32.500Z",
+    "filingsScanned": 9534,
     "monthlyRowCap": 3000,
     "daysPerMonthCap": 999,
     "rowsPerIndexDayCap": 1000,
@@ -1275,6 +1275,24 @@
       "id": "f4-0001193125-26-371312",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1137404/000119312526371312/ownership.xml",
       "clusterCount": 2
+    },
+    {
+      "ticker": "KOD",
+      "company": "Kodiak Sciences Inc.",
+      "filer": "Baker Bros. Advisors Lp",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 5200000,
+      "price": 126,
+      "value": 655200000,
+      "ownBefore": 68324093,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 69624093,
+      "ownChangePct": 1.9,
+      "id": "f4-0001193125-26-506870",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1551139/000119312526506870/ownership.xml",
+      "clusterCount": 1
     },
     {
       "ticker": "KOD",
@@ -10277,6 +10295,24 @@
       "clusterCount": 10
     },
     {
+      "ticker": "IOT",
+      "company": "Samsara Inc.",
+      "filer": "Andreessen Marc L",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 900000,
+      "price": 43.21,
+      "value": 38890345,
+      "ownBefore": 7402735,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-22",
+      "ownAfter": 6502735,
+      "ownChangePct": -12.2,
+      "id": "f4-0001160077-26-000016",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1160077/000116007726000016/form4-12222026_111239.xml",
+      "clusterCount": 7
+    },
+    {
       "ticker": "LRN",
       "company": "Stride, Inc.",
       "filer": "Haggart Dylan G.",
@@ -19256,7 +19292,7 @@
       "ownChangePct": -51.7,
       "id": "f4-0001193125-26-480350",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1565025/000119312526480350/ownership.xml",
-      "clusterCount": 4
+      "clusterCount": 5
     },
     {
       "ticker": "V",
@@ -23127,6 +23163,24 @@
       "id": "f4-0002073801-26-000039",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1579878/000207380126000039/form4-09012026_080955.xml",
       "clusterCount": 7
+    },
+    {
+      "ticker": "KOD",
+      "company": "Kodiak Sciences Inc.",
+      "filer": "Borgeson John A.",
+      "role": "CFO",
+      "txType": "매도",
+      "shares": 100000,
+      "price": 126,
+      "value": 12600000,
+      "ownBefore": 311930,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 211930,
+      "ownChangePct": -32.1,
+      "id": "f4-0001754045-26-000014",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1754045/000175404526000014/form4-12222026_091202.xml",
+      "clusterCount": 1
     },
     {
       "ticker": "SAIL",
@@ -29519,6 +29573,24 @@
       "clusterCount": 4
     },
     {
+      "ticker": "GRDN",
+      "company": "Guardian Pharmacy Services, Inc.",
+      "filer": "Bindley William E",
+      "role": "10%대주주",
+      "txType": "매도",
+      "shares": 182431,
+      "price": 52.26,
+      "value": 9533789,
+      "ownBefore": 82156830,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 81974399,
+      "ownChangePct": -0.2,
+      "id": "f4-0001193125-26-506820",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/903539/000119312526506820/ownership.xml",
+      "clusterCount": 12
+    },
+    {
       "ticker": "UTHR",
       "company": "UNITED THERAPEUTICS Corp",
       "filer": "Rothblatt Martine A",
@@ -34539,6 +34611,24 @@
       "id": "f4-0001193125-26-483980",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/314808/000119312526483980/ownership.xml",
       "clusterCount": 7
+    },
+    {
+      "ticker": "APP",
+      "company": "AppLovin Corp",
+      "filer": "Webb Maynard G Jr",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 15380,
+      "price": 500.39,
+      "value": 7696073,
+      "ownBefore": 227121,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 211741,
+      "ownChangePct": -6.8,
+      "id": "f4-0001209189-26-000011",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1751008/000120918926000011/primarydocument.xml",
+      "clusterCount": 1
     },
     {
       "ticker": "DASH",
@@ -50417,6 +50507,24 @@
       "clusterCount": 3
     },
     {
+      "ticker": "SSNC",
+      "company": "SS&amp;C Technologies Holdings Inc",
+      "filer": "Boulanger Normand A",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 50000,
+      "price": 80.64,
+      "value": 4031827,
+      "ownBefore": 994008,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 944008,
+      "ownChangePct": -5,
+      "id": "f4-0001193125-26-507031",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1194386/000119312526507031/ownership.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "COST",
       "company": "COSTCO WHOLESALE CORP /NEW",
       "filer": "Adamo Claudine",
@@ -54107,6 +54215,24 @@
       "clusterCount": 5
     },
     {
+      "ticker": "DPZ",
+      "company": "DOMINOS PIZZA INC",
+      "filer": "Balson Andrew",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 10000,
+      "price": 366.3,
+      "value": 3663001,
+      "ownBefore": 79126,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 69126,
+      "ownChangePct": -12.6,
+      "id": "f4-0001212449-26-000013",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1212449/000121244926000013/ownership.xml",
+      "clusterCount": 4
+    },
+    {
       "ticker": "CRCT",
       "company": "Cricut, Inc.",
       "filer": "Ashish Arora",
@@ -55779,6 +55905,24 @@
       "id": "f4-0001193125-26-389502",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1571996/000119312526389502/ownership.xml",
       "clusterCount": 13
+    },
+    {
+      "ticker": "GRDN",
+      "company": "Guardian Pharmacy Services, Inc.",
+      "filer": "Ackerman John",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 67068,
+      "price": 51.93,
+      "value": 3482577,
+      "ownBefore": 19709644,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 19642576,
+      "ownChangePct": -0.3,
+      "id": "f4-0001193125-26-506823",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2037898/000119312526506823/ownership.xml",
+      "clusterCount": 12
     },
     {
       "ticker": "GOLD",
@@ -59684,7 +59828,7 @@
       "ownChangePct": -18.8,
       "id": "f4-0001804695-26-000014",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1286681/000180469526000014/ownership.xml",
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "TDY",
@@ -62078,7 +62222,7 @@
       "ownChangePct": -39,
       "id": "f4-0001090872-26-000087",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000087/form4.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "AVO",
@@ -64491,6 +64635,24 @@
       "id": "f4-0001251445-26-000004",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/936395/000125144526000004/edgardoc.xml",
       "clusterCount": 10
+    },
+    {
+      "ticker": "AHR",
+      "company": "American Healthcare REIT, Inc.",
+      "filer": "Streiff Mathieu B.",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 42185,
+      "price": 63.48,
+      "value": 2677828,
+      "ownBefore": 192373,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 150188,
+      "ownChangePct": -21.9,
+      "id": "f4-0001193125-26-506862",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526506862/ownership.xml",
+      "clusterCount": 3
     },
     {
       "ticker": "GTX",
@@ -76874,7 +77036,7 @@
       "ownChangePct": -29.4,
       "id": "f4-0001851848-26-000014",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1286681/000185184826000014/ownership.xml",
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "SYM",
@@ -83213,6 +83375,24 @@
       "clusterCount": 6
     },
     {
+      "ticker": "LEO",
+      "company": "BNY MELLON STRATEGIC MUNICIPALS, INC.",
+      "filer": "Saba Capital Management, L.p.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 312019,
+      "price": 5.58,
+      "value": 1739755,
+      "ownBefore": 15571451,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 15883470,
+      "ownChangePct": 2,
+      "id": "f4-0001510281-26-000568",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000568/primary_doc.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "PATH",
       "company": "UiPath, Inc.",
       "filer": "Gupta Ashim",
@@ -83267,6 +83447,24 @@
       "clusterCount": 2
     },
     {
+      "ticker": "PYYX",
+      "company": "PYXUS INTERNATIONAL, INC.",
+      "filer": "Owl Creek Asset Management, L.p.",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 1109081,
+      "price": 1.57,
+      "value": 1738032,
+      "ownBefore": 25675815,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 26784896,
+      "ownChangePct": 4.3,
+      "id": "f4-0000902664-26-004943",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1269751/000090266426004943/ownership.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "SOUN",
       "company": "SOUNDHOUND AI, INC.",
       "filer": "Mohajer Keyvan",
@@ -83283,6 +83481,24 @@
       "id": "f4-0001917995-26-000018",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1917995/000191799526000018/primarydocument.xml",
       "clusterCount": 5
+    },
+    {
+      "ticker": "TEAM",
+      "company": "Atlassian Corp",
+      "filer": "Cannon-brookes Michael",
+      "role": "CEO",
+      "txType": "매수",
+      "shares": 13400,
+      "price": 129.45,
+      "value": 1734632,
+      "ownBefore": 1922552,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 1935952,
+      "ownChangePct": 0.7,
+      "id": "f4-0001666120-26-000060",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1650372/000166612026000060/primarydocument.xml",
+      "clusterCount": 1
     },
     {
       "ticker": "BWB",
@@ -93293,6 +93509,24 @@
       "clusterCount": 2
     },
     {
+      "ticker": "OKTA",
+      "company": "Okta, Inc.",
+      "filer": "Addison Jonathan James",
+      "role": "Chief Revenue Officer",
+      "txType": "매도",
+      "shares": 6146,
+      "price": 220.24,
+      "value": 1353587,
+      "ownBefore": 11362,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 5216,
+      "ownChangePct": -54.1,
+      "id": "f4-0002010033-26-000010",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2010033/000201003326000010/wk-form4_1797976739.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "RCAT",
       "company": "Red Cat Holdings, Inc.",
       "filer": "Thompson Jeffrey M",
@@ -95162,7 +95396,7 @@
       "ownChangePct": -69.5,
       "id": "f4-0001193125-26-495020",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1565025/000119312526495020/ownership.xml",
-      "clusterCount": 4
+      "clusterCount": 5
     },
     {
       "ticker": "CDNS",
@@ -95271,6 +95505,24 @@
       "id": "f4-0001601099-26-000059",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1851112/000160109926000059/wk-form4_1788466787.xml",
       "clusterCount": 7
+    },
+    {
+      "ticker": "BB",
+      "company": "BLACKBERRY Ltd",
+      "filer": "Giamatteo John Joseph",
+      "role": "CEO",
+      "txType": "매도",
+      "shares": 100000,
+      "price": 12.93,
+      "value": 1293000,
+      "ownBefore": 542494,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 442494,
+      "ownChangePct": -18.4,
+      "id": "f4-0001070235-26-000174",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000174/wk-form4_1797975221.xml",
+      "clusterCount": 5
     },
     {
       "ticker": "WMB",
@@ -97305,6 +97557,24 @@
       "id": "f4-0001910388-26-000010",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/886982/000191038826000010/wk-form4_1788293040.xml",
       "clusterCount": 2
+    },
+    {
+      "ticker": "AFL",
+      "company": "AFLAC INC",
+      "filer": "Japan Post Holdings Co., Ltd.",
+      "role": "10%대주주",
+      "txType": "매도",
+      "shares": 10900,
+      "price": 113.8,
+      "value": 1240399,
+      "ownBefore": 99535648,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 99524748,
+      "ownChangePct": 0,
+      "id": "f4-0001104659-26-139990",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/4977/000110465926139990/tm2630929-15_4seq1.xml",
+      "clusterCount": 5
     },
     {
       "ticker": "HAYW",
@@ -103931,6 +104201,24 @@
       "clusterCount": 1
     },
     {
+      "ticker": "BB",
+      "company": "BLACKBERRY Ltd",
+      "filer": "Armstrong-owen Jennifer",
+      "role": "Sr VP &amp; Chief People",
+      "txType": "매도",
+      "shares": 80000,
+      "price": 13.34,
+      "value": 1067200,
+      "ownBefore": 113904,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 73904,
+      "ownChangePct": -35.1,
+      "id": "f4-0001070235-26-000173",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2009144/000107023526000173/wk-form4_1797975215.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "LYV",
       "company": "Live Nation Entertainment, Inc.",
       "filer": "Capo Brian",
@@ -108701,6 +108989,24 @@
       "clusterCount": 2
     },
     {
+      "ticker": "TEAM",
+      "company": "Atlassian Corp",
+      "filer": "Farquhar Scott",
+      "role": "10%대주주",
+      "txType": "매도",
+      "shares": 7574,
+      "price": 129.44,
+      "value": 980402,
+      "ownBefore": 509085,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 501511,
+      "ownChangePct": -1.5,
+      "id": "f4-0001666121-26-000045",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1650372/000166612126000045/primarydocument.xml",
+      "clusterCount": 4
+    },
+    {
       "ticker": "BJ",
       "company": "BJ's Wholesale Club Holdings, Inc.",
       "filer": "Eddy Robert W.",
@@ -109365,6 +109671,24 @@
       "id": "f4-0002056024-26-000006",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/2056024/000205602426000006/primarydocument.xml",
       "clusterCount": 7
+    },
+    {
+      "ticker": "A",
+      "company": "AGILENT TECHNOLOGIES, INC.",
+      "filer": "Anand Mala",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 5222,
+      "price": 185.3,
+      "value": 967624,
+      "ownBefore": 16705,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 14094,
+      "ownChangePct": -15.6,
+      "id": "f4-0001090872-26-000109",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000109/form4.xml",
+      "clusterCount": 3
     },
     {
       "ticker": "CFBK",
@@ -112316,7 +112640,7 @@
       "ownChangePct": -18.2,
       "id": "f4-0001851848-26-000016",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1286681/000185184826000016/ownership.xml",
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "EXLS",
@@ -114800,7 +115124,7 @@
       "ownChangePct": -28.6,
       "id": "f4-0001193125-26-495028",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1565025/000119312526495028/ownership.xml",
-      "clusterCount": 4
+      "clusterCount": 5
     },
     {
       "ticker": "CSW",
@@ -124271,6 +124595,24 @@
       "clusterCount": 8
     },
     {
+      "ticker": "BETA",
+      "company": "BETA Technologies, Inc.",
+      "filer": "Clark Kyle",
+      "role": "SEE REMARKS",
+      "txType": "매도",
+      "shares": 45000,
+      "price": 15.6,
+      "value": 702021,
+      "ownBefore": 13577808,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-22",
+      "ownAfter": 13532808,
+      "ownChangePct": -0.3,
+      "id": "f4-0001193125-26-507043",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1784570/000119312526507043/ownership.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "FOX",
       "company": "Fox Corp",
       "filer": "Ryan Paul D",
@@ -132497,6 +132839,24 @@
       "clusterCount": 3
     },
     {
+      "ticker": "PLMR",
+      "company": "Palomar Holdings, Inc.",
+      "filer": "Armstrong Mac",
+      "role": "CEO",
+      "txType": "매도",
+      "shares": 3500,
+      "price": 170.63,
+      "value": 597217,
+      "ownBefore": 920768,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 917268,
+      "ownChangePct": -0.4,
+      "id": "f4-0001214659-26-015705",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1772383/000121465926015705/marketforms-74587.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "RCL",
       "company": "ROYAL CARIBBEAN CRUISES LTD",
       "filer": "Lake Robert Alexander",
@@ -136727,6 +137087,24 @@
       "clusterCount": 3
     },
     {
+      "ticker": "ATEX",
+      "company": "Anterix Inc.",
+      "filer": "Kuhn Thomas R.",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 5000,
+      "price": 110,
+      "value": 549998,
+      "ownBefore": 100517,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 95517,
+      "ownChangePct": -5,
+      "id": "f4-0001571521-26-000007",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1304492/000157152126000007/wk-form4_1797986064.xml",
+      "clusterCount": 7
+    },
+    {
       "ticker": "MXF",
       "company": "MEXICO FUND INC",
       "filer": "Saba Capital Management, L.p.",
@@ -139119,6 +139497,24 @@
       "id": "f4-0001923149-26-000008",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/927003/000192314926000008/ownership.xml",
       "clusterCount": 4
+    },
+    {
+      "ticker": "ALMR",
+      "company": "Alamar Biosciences, Inc.",
+      "filer": "White Timothy Ogden",
+      "role": "President",
+      "txType": "매도",
+      "shares": 15000,
+      "price": 35.05,
+      "value": 525797,
+      "ownBefore": 1432529,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-22",
+      "ownAfter": 1417529,
+      "ownChangePct": -1,
+      "id": "f4-0002126704-26-000009",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2104204/000212670426000009/form4-12222026_111218.xml",
+      "clusterCount": 3
     },
     {
       "ticker": "S",
@@ -146591,6 +146987,24 @@
       "clusterCount": 7
     },
     {
+      "ticker": "AXON",
+      "company": "AXON ENTERPRISE, INC.",
+      "filer": "Fields Isaiah",
+      "role": "Chief Legal Officer",
+      "txType": "매도",
+      "shares": 1017,
+      "price": 450,
+      "value": 457650,
+      "ownBefore": 61959,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 60942,
+      "ownChangePct": -1.6,
+      "id": "f4-0001628280-26-080900",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1069183/000162828026080900/wk-form4_1797974231.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "BHR",
       "company": "Braemar Hotels &amp; Resorts Inc.",
       "filer": "Stockton Richard J",
@@ -146769,6 +147183,24 @@
       "id": "f4-0001794012-26-000012",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1362190/000179401226000012/form4-12082026_021207.xml",
       "clusterCount": 2
+    },
+    {
+      "ticker": "BB",
+      "company": "BLACKBERRY Ltd",
+      "filer": "Kurtz Philip S.",
+      "role": "CLO &amp; Corp. Secretar",
+      "txType": "매도",
+      "shares": 35000,
+      "price": 13,
+      "value": 455000,
+      "ownBefore": 73109,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 38109,
+      "ownChangePct": -47.9,
+      "id": "f4-0001070235-26-000175",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000175/wk-form4_1797975226.xml",
+      "clusterCount": 5
     },
     {
       "ticker": "DRS",
@@ -153179,6 +153611,24 @@
       "clusterCount": 3
     },
     {
+      "ticker": "BBD",
+      "company": "BANK BRADESCO",
+      "filer": "Ramalho Miranda Jose Augusto",
+      "role": "Executive Officer",
+      "txType": "매도",
+      "shares": 28360,
+      "price": 14.16,
+      "value": 401578,
+      "ownBefore": 413566,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 385206,
+      "ownChangePct": -6.9,
+      "id": "f4-0001292814-26-005598",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1160330/000129281426005598/ownership.xml",
+      "clusterCount": 6
+    },
+    {
       "ticker": "VTMX",
       "company": "Vesta Real Estate Corporation, S.A.B. de C.V.",
       "filer": "Berho Carranza Diego",
@@ -155267,6 +155717,24 @@
       "clusterCount": 5
     },
     {
+      "ticker": "AFRM",
+      "company": "Affirm Holdings, Inc.",
+      "filer": "O'hare Robert",
+      "role": "CFO",
+      "txType": "매도",
+      "shares": 5539,
+      "price": 70,
+      "value": 387730,
+      "ownBefore": 10192,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 4653,
+      "ownChangePct": -54.3,
+      "id": "f4-0001628280-26-080855",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1820953/000162828026080855/wk-form4_1797973204.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "HUM",
       "company": "HUMANA INC",
       "filer": "Frederick Wayne A.i.",
@@ -156938,7 +157406,7 @@
       "ownChangePct": -42.9,
       "id": "f4-0001193125-26-418085",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1565025/000119312526418085/ownership.xml",
-      "clusterCount": 4
+      "clusterCount": 5
     },
     {
       "ticker": "SI",
@@ -168062,7 +168530,7 @@
       "ownChangePct": -11.6,
       "id": "f4-0001193125-26-455859",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526455859/ownership.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "URG",
@@ -177206,7 +177674,7 @@
       "ownChangePct": -6,
       "id": "f4-0002042181-26-000012",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1286681/000204218126000012/ownership.xml",
-      "clusterCount": 3
+      "clusterCount": 4
     },
     {
       "ticker": "CON",
@@ -179564,7 +180032,7 @@
       "ownChangePct": -4,
       "id": "f4-0001193125-26-465541",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526465541/ownership.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "PNNT",
@@ -181346,7 +181814,7 @@
       "ownChangePct": -3.7,
       "id": "f4-0001193125-26-379084",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526379084/ownership.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "CHWY",
@@ -182627,6 +183095,24 @@
       "clusterCount": 2
     },
     {
+      "ticker": "ANIP",
+      "company": "ANI PHARMACEUTICALS INC",
+      "filer": "Leonard Matthew J",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 2864,
+      "price": 75.3,
+      "value": 215664,
+      "ownBefore": 12442,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 9578,
+      "ownChangePct": -23,
+      "id": "f4-0001773152-26-000010",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1023024/000177315226000010/wk-form4_1797981878.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "SBFG",
       "company": "SB FINANCIAL GROUP, INC.",
       "filer": "Hardgrove Richard L",
@@ -183489,6 +183975,24 @@
       "id": "f4-0001242025-26-000003",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/882508/000124202526000003/form4-09182026_040901.xml",
       "clusterCount": 4
+    },
+    {
+      "ticker": "RCUS",
+      "company": "Arcus Biosciences, Inc.",
+      "filer": "Azoy Alexander",
+      "role": "Chief Accounting Officer",
+      "txType": "매도",
+      "shares": 13218,
+      "price": 16.02,
+      "value": 211696,
+      "ownBefore": 33158,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 26549,
+      "ownChangePct": -19.9,
+      "id": "f4-0001771961-26-000018",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1724521/000177196126000018/wk-form4_1797984328.xml",
+      "clusterCount": 7
     },
     {
       "ticker": "GPRE",
@@ -189845,6 +190349,24 @@
       "clusterCount": 4
     },
     {
+      "ticker": "BB",
+      "company": "BLACKBERRY Ltd",
+      "filer": "Foote Tim",
+      "role": "CFO",
+      "txType": "매도",
+      "shares": 15000,
+      "price": 13.02,
+      "value": 195300,
+      "ownBefore": 71616,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 56616,
+      "ownChangePct": -20.9,
+      "id": "f4-0001070235-26-000172",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000172/wk-form4_1797975210.xml",
+      "clusterCount": 5
+    },
+    {
       "ticker": "AMSS",
       "company": "AMASS BRANDS",
       "filer": "Lewis Michael V",
@@ -190688,7 +191210,7 @@
       "ownChangePct": -11.4,
       "id": "f4-0001090872-26-000065",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1090872/000109087226000065/form4.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "SNEX",
@@ -193425,6 +193947,24 @@
       "id": "f4-0001628280-26-074305",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1382072/000162828026074305/wk-form4_1794872921.xml",
       "clusterCount": 8
+    },
+    {
+      "ticker": "ARLO",
+      "company": "Arlo Technologies, Inc.",
+      "filer": "Binder Kurtis Joseph",
+      "role": "CFO",
+      "txType": "매도",
+      "shares": 11619,
+      "price": 15.51,
+      "value": 180265,
+      "ownBefore": 312147,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 300528,
+      "ownChangePct": -3.7,
+      "id": "f4-0001654737-26-000016",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1736946/000165473726000016/form4-12222026_101225.xml",
+      "clusterCount": 3
     },
     {
       "ticker": "LIEN",
@@ -196865,6 +197405,24 @@
       "clusterCount": 4
     },
     {
+      "ticker": "AOUT",
+      "company": "American Outdoor Brands, Inc.",
+      "filer": "Gluchowski Gregory J. Jr.",
+      "role": "이사",
+      "txType": "매수",
+      "shares": 10000,
+      "price": 16.74,
+      "value": 167400,
+      "ownBefore": 93148,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 103148,
+      "ownChangePct": 10.7,
+      "id": "f4-0001645593-26-000004",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1808997/000164559326000004/wk-form4_1797973841.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "EVCM",
       "company": "EverCommerce Inc.",
       "filer": "Remer Eric Richard",
@@ -199364,7 +199922,7 @@
       "ownChangePct": -2.9,
       "id": "f4-0001193125-26-405369",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1632970/000119312526405369/ownership.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "API",
@@ -204173,6 +204731,24 @@
       "clusterCount": 1
     },
     {
+      "ticker": "XZO",
+      "company": "Exzeo Group, Inc.",
+      "filer": "Baker Brook Armstrong",
+      "role": "General Counsel",
+      "txType": "매수",
+      "shares": 10020,
+      "price": 13.94,
+      "value": 139679,
+      "ownBefore": 240415,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 250435,
+      "ownChangePct": 4.2,
+      "id": "f4-0001193125-26-506881",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/2094018/000119312526506881/ownership.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "ZIM",
       "company": "ZIM Integrated Shipping Services Ltd.",
       "filer": "Tiran Assaf",
@@ -204621,6 +205197,24 @@
       "id": "f4-0002048500-26-000018",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1674632/000204850026000018/primarydocument.xml",
       "clusterCount": 6
+    },
+    {
+      "ticker": "BB",
+      "company": "BLACKBERRY Ltd",
+      "filer": "Wall John Christopher",
+      "role": "President",
+      "txType": "매도",
+      "shares": 10579,
+      "price": 13.04,
+      "value": 137950,
+      "ownBefore": 33265,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 22686,
+      "ownChangePct": -31.8,
+      "id": "f4-0001070235-26-000176",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1070235/000107023526000176/wk-form4_1797975234.xml",
+      "clusterCount": 5
     },
     {
       "ticker": "BPRE",
@@ -205268,7 +205862,7 @@
       "ownChangePct": 4.2,
       "id": "f4-0001437749-26-040049",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040049/rdgdoc.xml",
-      "clusterCount": 1
+      "clusterCount": 2
     },
     {
       "ticker": "ADC",
@@ -207644,7 +208238,7 @@
       "ownChangePct": -5.7,
       "id": "f4-0001628280-26-058920",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000162828026058920/wk-form4_1787690594.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "PAYS",
@@ -211424,7 +212018,7 @@
       "ownChangePct": 3,
       "id": "f4-0001437749-26-040306",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040306/rdgdoc.xml",
-      "clusterCount": 1
+      "clusterCount": 2
     },
     {
       "ticker": "PETV",
@@ -214520,7 +215114,7 @@
       "ownChangePct": 3.7,
       "id": "f4-0001437749-26-039755",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/744825/000143774926039755/rdgdoc.xml",
-      "clusterCount": 1
+      "clusterCount": 2
     },
     {
       "ticker": "KURA",
@@ -216791,6 +217385,24 @@
       "clusterCount": 2
     },
     {
+      "ticker": "BNC",
+      "company": "BNB Standard Corp",
+      "filer": "Scaramucci Anthony",
+      "role": "이사",
+      "txType": "매수",
+      "shares": 36630,
+      "price": 2.73,
+      "value": 99974,
+      "ownBefore": 0,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-22",
+      "ownAfter": 36630,
+      "ownChangePct": 0,
+      "id": "f4-0001482541-26-000105",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1482541/000148254126000105/wk-form4_1797973313.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "SPTX",
       "company": "Seaport Therapeutics, Inc.",
       "filer": "Torres Denice",
@@ -218642,7 +219254,7 @@
       "ownChangePct": -3.4,
       "id": "f4-0001491874-26-000005",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000149187426000005/wk-form4_1792788493.xml",
-      "clusterCount": 2
+      "clusterCount": 3
     },
     {
       "ticker": "RENT",
@@ -222387,6 +222999,24 @@
       "id": "f4-0001510281-26-000369",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/818972/000151028126000369/primary_doc.xml",
       "clusterCount": 1
+    },
+    {
+      "ticker": "ATNI",
+      "company": "ATN International, Inc.",
+      "filer": "Prior Cornelius B Jr",
+      "role": "10%대주주",
+      "txType": "매도",
+      "shares": 3000,
+      "price": 29.45,
+      "value": 88350,
+      "ownBefore": 33684,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 30684,
+      "ownChangePct": -8.9,
+      "id": "f4-0001628280-26-080792",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/879585/000162828026080792/wk-form4_1797951423.xml",
+      "clusterCount": 2
     },
     {
       "ticker": "CRDA CRDB",
@@ -229298,6 +229928,24 @@
       "ownChangePct": -3.6,
       "id": "f4-0001178913-26-004405",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1762301/000117891326004405/zk2635741.xml",
+      "clusterCount": 5
+    },
+    {
+      "ticker": "CRL",
+      "company": "CHARLES RIVER LABORATORIES INTERNATIONAL, INC.",
+      "filer": "Andrews Nancy C",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 211,
+      "price": 349.48,
+      "value": 73740,
+      "ownBefore": 1649,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 1438,
+      "ownChangePct": -12.8,
+      "id": "f4-0001100682-26-000171",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1804999/000110068226000171/form4.xml",
       "clusterCount": 5
     },
     {
@@ -241541,6 +242189,24 @@
       "clusterCount": 1
     },
     {
+      "ticker": "DCM",
+      "company": "DeFi Capital Markets, Inc.",
+      "filer": "Ault Milton C Iii",
+      "role": "10%대주주",
+      "txType": "매수",
+      "shares": 12000,
+      "price": 4.2,
+      "value": 50454,
+      "ownBefore": 166426,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 178426,
+      "ownChangePct": 7.2,
+      "id": "f4-0001214659-26-015707",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1212502/000121465926015707/doc4.xml",
+      "clusterCount": 1
+    },
+    {
       "ticker": "OPFI",
       "company": "OppFi Inc.",
       "filer": "Schwartz Todd G.",
@@ -245031,6 +245697,24 @@
       "id": "f4-0001104659-26-134393",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1623925/000110465926134393/tm2631156-1_4seq1.xml",
       "clusterCount": 2
+    },
+    {
+      "ticker": "ABEV",
+      "company": "AMBEV S.A.",
+      "filer": "Duarte Valdecir",
+      "role": "See Remarks",
+      "txType": "매도",
+      "shares": 16300,
+      "price": 2.81,
+      "value": 45880,
+      "ownBefore": 3201825,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-02",
+      "ownAfter": 3185525,
+      "ownChangePct": -0.5,
+      "id": "f4-0001193125-26-506833",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1565025/000119312526506833/ownership.xml",
+      "clusterCount": 5
     },
     {
       "ticker": "NYSE: VTEX",
@@ -249674,6 +250358,24 @@
       "ownChangePct": 7.2,
       "id": "f4-0001437749-26-037835",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1120970/000143774926037835/rdgdoc.xml",
+      "clusterCount": 2
+    },
+    {
+      "ticker": "AMS",
+      "company": "AMERICAN SHARED HOSPITAL SERVICES",
+      "filer": "Stachowiak Raymond C",
+      "role": "Executive Chairman",
+      "txType": "매수",
+      "shares": 36722,
+      "price": 1.09,
+      "value": 39883,
+      "ownBefore": 2887924,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-22",
+      "ownAfter": 2924646,
+      "ownChangePct": 1.3,
+      "id": "f4-0001437749-26-040617",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040617/rdgdoc.xml",
       "clusterCount": 2
     },
     {
@@ -264599,6 +265301,24 @@
       "clusterCount": 1
     },
     {
+      "ticker": "BVFL",
+      "company": "BV Financial, Inc.",
+      "filer": "Crompton William B. Iii",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 1097,
+      "price": 19.78,
+      "value": 21696,
+      "ownBefore": 34413,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-18",
+      "ownAfter": 33316,
+      "ownChangePct": -3.2,
+      "id": "f4-0001437749-26-040560",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1302387/000143774926040560/rdgdoc.xml",
+      "clusterCount": 2
+    },
+    {
       "ticker": "GEOS",
       "company": "GEOSPACE TECHNOLOGIES CORP",
       "filer": "Bushey Ronald Todd",
@@ -266849,6 +267569,24 @@
       "clusterCount": 1
     },
     {
+      "ticker": "ALLO",
+      "company": "Allogene Therapeutics, Inc.",
+      "filer": "Messemer Deborah M.",
+      "role": "이사",
+      "txType": "매도",
+      "shares": 23850,
+      "price": 0.74,
+      "value": 17678,
+      "ownBefore": 155131,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-21",
+      "ownAfter": 131281,
+      "ownChangePct": -15.4,
+      "id": "f4-0001754424-26-000005",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/1737287/000175442426000005/wk-form4_1797976141.xml",
+      "clusterCount": 3
+    },
+    {
       "ticker": "XPEPX",
       "company": "AMG Pantheon Fund, LLC",
       "filer": "Sassine Victoria",
@@ -267081,6 +267819,24 @@
       "id": "f4-0001193125-26-465657",
       "secUrl": "https://www.sec.gov/Archives/edgar/data/1580050/000119312526465657/ownership.xml",
       "clusterCount": 1
+    },
+    {
+      "ticker": "AMS",
+      "company": "AMERICAN SHARED HOSPITAL SERVICES",
+      "filer": "Tagawa Craig Kenji",
+      "role": "CEO",
+      "txType": "매수",
+      "shares": 10000,
+      "price": 1.08,
+      "value": 10800,
+      "ownBefore": 35501,
+      "filedDate": "2026-12-22",
+      "txDate": "2026-12-22",
+      "ownAfter": 45501,
+      "ownChangePct": 28.2,
+      "id": "f4-0001437749-26-040605",
+      "secUrl": "https://www.sec.gov/Archives/edgar/data/744825/000143774926040605/rdgdoc.xml",
+      "clusterCount": 2
     },
     {
       "ticker": "MPB",
